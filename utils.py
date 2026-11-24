@@ -148,9 +148,28 @@ def missingness_profile(df: pd.DataFrame, cols) -> pd.DataFrame:
             "variable": c,
             "missing_n": int(df[c].isna().sum()),
             "missing_%": round(100 * df[c].isna().mean(), 1),
-            "cant_assess_n": int(df[c].eq("C").sum()) if df[c].dtype == object else 0,
+            # compare as text so it works whatever dtype pandas gives the column
+            "cant_assess_n": int(df[c].astype(str).eq("C").sum()),
         })
-    return pd.DataFrame(rows).sort_values("missing_n", ascending=False).reset_index(drop=True)
+    return (pd.DataFrame(rows).sort_values(["missing_n", "cant_assess_n"], ascending=False)
+            .reset_index(drop=True))
+
+
+def case_mix_by_group(df: pd.DataFrame, group: str) -> pd.DataFrame:
+    """Predictor summary per group (no outcomes), to check how similar the splits are."""
+    def summarise(g: pd.DataFrame) -> dict:
+        return {
+            "patients": len(g),
+            "Age, mean": round(g.AGE.mean(), 1),
+            "Female, %": round(100 * g.SEX.eq("F").mean(), 1),
+            "Drowsy or unconscious, %": round(100 * g.RCONSC.isin(["D", "U"]).mean(), 1),
+            "Total anterior stroke (TACS), %": round(100 * g.STYPE.eq("TACS").mean(), 1),
+            "Atrial fibrillation, % of known": round(100 * g.RATRIAL.eq("Y").sum() / max(g.RATRIAL.notna().sum(), 1), 1),
+            "CT before randomisation, %": round(100 * g.RCT.eq("Y").mean(), 1),
+            "Hours from stroke, median": g.RDELAY.median(),
+            "Systolic BP, median": g.RSBP.median(),
+        }
+    return pd.DataFrame({name: summarise(g) for name, g in df.groupby(group, sort=False)})
 
 
 def at_risk_table(time: pd.Series, event: pd.Series, horizons) -> pd.DataFrame:
