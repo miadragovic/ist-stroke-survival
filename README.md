@@ -1,6 +1,6 @@
 # Predicting in-hospital death after acute stroke (International Stroke Trial)
 
-AI for Healthcare, final group assignment. _Group members: to add._
+AI for Healthcare, final group assignment.
 
 > **Status:** draft. Steps 1-5 of the notebook are filled in; sections marked _TODO_ are completed as the project progresses.
 
