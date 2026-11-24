@@ -1,0 +1,17 @@
+# Create with:  conda env create -f environment.yml   then:  conda activate ist-survival
+# Draft pins: install once on one laptop, run the notebook, then freeze any changes for the whole group
+name: ist-survival
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas=2.2.3
+  - scikit-learn=1.5.2
+  - matplotlib=3.9.2
+  - lifelines=0.29.0
+  - scikit-survival=0.23.1
+  - shap=0.46.0
+  - joblib=1.4.2
+  - jupyterlab=4.2.5
+  - ipykernel=6.29.5

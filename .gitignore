@@ -1,0 +1,12 @@
+# Data: download from Edinburgh DataShare (see README), do not commit
+data/*.csv
+data/*.txt
+
+# Python and Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+
+# Large model files (save the final one deliberately in Step 14)
+*.joblib
