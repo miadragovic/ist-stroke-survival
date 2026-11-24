@@ -7,7 +7,7 @@ dependencies:
   - python=3.11
   - numpy=1.26.4
   - pandas=2.2.3
-  - scikit-learn=1.5.2
+  - scikit-learn=1.4.2
   - matplotlib=3.9.2
   - lifelines=0.29.0
   - scikit-survival=0.23.1
