@@ -1,0 +1,121 @@
+column,decision
+AGE,Predictor (known at randomisation)
+RDELAY,Predictor (known at randomisation)
+RSBP,Predictor (known at randomisation)
+SEX,Predictor (known at randomisation)
+RCONSC,Predictor (known at randomisation)
+RSLEEP,Predictor (known at randomisation)
+RATRIAL,Predictor (known at randomisation)
+RCT,Predictor (known at randomisation)
+RVISINF,Predictor (known at randomisation)
+RHEP24,Predictor (known at randomisation)
+RASP3,Predictor (known at randomisation)
+RDEF1,Predictor (known at randomisation)
+RDEF2,Predictor (known at randomisation)
+RDEF3,Predictor (known at randomisation)
+RDEF4,Predictor (known at randomisation)
+RDEF5,Predictor (known at randomisation)
+RDEF6,Predictor (known at randomisation)
+RDEF7,Predictor (known at randomisation)
+RDEF8,Predictor (known at randomisation)
+STYPE,Predictor (known at randomisation)
+RXASP,Excluded: trial drug allocation (randomised; not available in routine care)
+RXHEP,Excluded: trial drug allocation (randomised; not available in routine care)
+RDATE,"Excluded: administrative timing, used for the split only"
+rand_date,"Excluded: administrative timing, used for the split only"
+rand_year,"Excluded: administrative timing, used for the split only"
+HOURLOCAL,"Excluded: administrative timing, used for the split only"
+MINLOCAL,"Excluded: administrative timing, used for the split only"
+DAYLOCAL,"Excluded: administrative timing, used for the split only"
+HOSPNUM,"Excluded: site identifiers, used for subgroup and robustness checks"
+COUNTRY,"Excluded: site identifiers, used for subgroup and robustness checks"
+CNTRYNUM,"Excluded: site identifiers, used for subgroup and robustness checks"
+patient_id,Excluded: identifier
+DASP14,Leakage: recorded after randomisation on the 14-day/discharge form
+DASPLT,Leakage: recorded after randomisation on the 14-day/discharge form
+DLH14,Leakage: recorded after randomisation on the 14-day/discharge form
+DMH14,Leakage: recorded after randomisation on the 14-day/discharge form
+DHH14,Leakage: recorded after randomisation on the 14-day/discharge form
+DSCH,Leakage: recorded after randomisation on the 14-day/discharge form
+DIVH,Leakage: recorded after randomisation on the 14-day/discharge form
+DAP,Leakage: recorded after randomisation on the 14-day/discharge form
+DOAC,Leakage: recorded after randomisation on the 14-day/discharge form
+DGORM,Leakage: recorded after randomisation on the 14-day/discharge form
+DSTER,Leakage: recorded after randomisation on the 14-day/discharge form
+DCAA,Leakage: recorded after randomisation on the 14-day/discharge form
+DHAEMD,Leakage: recorded after randomisation on the 14-day/discharge form
+DCAREND,Leakage: recorded after randomisation on the 14-day/discharge form
+DTHROMB,Leakage: recorded after randomisation on the 14-day/discharge form
+DMAJNCH,Leakage: recorded after randomisation on the 14-day/discharge form
+DMAJNCHD,Leakage: recorded after randomisation on the 14-day/discharge form
+DMAJNCHX,Leakage: recorded after randomisation on the 14-day/discharge form
+DSIDE,Leakage: recorded after randomisation on the 14-day/discharge form
+DSIDED,Leakage: recorded after randomisation on the 14-day/discharge form
+DSIDEX,Leakage: recorded after randomisation on the 14-day/discharge form
+DDIAGISC,Leakage: recorded after randomisation on the 14-day/discharge form
+DDIAGHA,Leakage: recorded after randomisation on the 14-day/discharge form
+DDIAGUN,Leakage: recorded after randomisation on the 14-day/discharge form
+DNOSTRK,Leakage: recorded after randomisation on the 14-day/discharge form
+DNOSTRKX,Leakage: recorded after randomisation on the 14-day/discharge form
+DRSISC,Leakage: recorded after randomisation on the 14-day/discharge form
+DRSISCD,Leakage: recorded after randomisation on the 14-day/discharge form
+DRSH,Leakage: recorded after randomisation on the 14-day/discharge form
+DRSHD,Leakage: recorded after randomisation on the 14-day/discharge form
+DRSUNK,Leakage: recorded after randomisation on the 14-day/discharge form
+DRSUNKD,Leakage: recorded after randomisation on the 14-day/discharge form
+DPE,Leakage: recorded after randomisation on the 14-day/discharge form
+DPED,Leakage: recorded after randomisation on the 14-day/discharge form
+DALIVE,Leakage: recorded after randomisation on the 14-day/discharge form
+DALIVED,Leakage: recorded after randomisation on the 14-day/discharge form
+DPLACE,Leakage: recorded after randomisation on the 14-day/discharge form
+DDEAD,Leakage: recorded after randomisation on the 14-day/discharge form
+DDEADD,Leakage: recorded after randomisation on the 14-day/discharge form
+DDEADC,Leakage: recorded after randomisation on the 14-day/discharge form
+DDEADX,Leakage: recorded after randomisation on the 14-day/discharge form
+FDEAD,Leakage: recorded at 6-month follow-up
+FLASTD,Leakage: recorded at 6-month follow-up
+FDEADD,Leakage: recorded at 6-month follow-up
+FDEADC,Leakage: recorded at 6-month follow-up
+FDEADX,Leakage: recorded at 6-month follow-up
+FRECOVER,Leakage: recorded at 6-month follow-up
+FDENNIS,Leakage: recorded at 6-month follow-up
+FPLACE,Leakage: recorded at 6-month follow-up
+FAP,Leakage: recorded at 6-month follow-up
+FOAC,Leakage: recorded at 6-month follow-up
+DIED,Leakage: derived from outcomes or follow-up
+TD,Leakage: derived from outcomes or follow-up
+ID14,Leakage: derived from outcomes or follow-up
+SET14D,Leakage: derived from outcomes or follow-up
+OCCODE,Leakage: derived from outcomes or follow-up
+ONDRUG,Leakage: derived from outcomes or follow-up
+NCCODE,Leakage: derived from outcomes or follow-up
+CMPLASP,Leakage: derived from outcomes or follow-up
+CMPLHEP,Leakage: derived from outcomes or follow-up
+FU1_RECD,Leakage: derived from outcomes or follow-up
+FU2_DONE,Leakage: derived from outcomes or follow-up
+FU1_COMP,Leakage: derived from outcomes or follow-up
+H14,Leakage: derived from outcomes or follow-up
+ISC14,Leakage: derived from outcomes or follow-up
+NK14,Leakage: derived from outcomes or follow-up
+STRK14,Leakage: derived from outcomes or follow-up
+HTI14,Leakage: derived from outcomes or follow-up
+PE14,Leakage: derived from outcomes or follow-up
+DVT14,Leakage: derived from outcomes or follow-up
+TRAN14,Leakage: derived from outcomes or follow-up
+NCB14,Leakage: derived from outcomes or follow-up
+DEAD1,Leakage: derived from outcomes or follow-up
+DEAD2,Leakage: derived from outcomes or follow-up
+DEAD3,Leakage: derived from outcomes or follow-up
+DEAD4,Leakage: derived from outcomes or follow-up
+DEAD5,Leakage: derived from outcomes or follow-up
+DEAD6,Leakage: derived from outcomes or follow-up
+DEAD7,Leakage: derived from outcomes or follow-up
+DEAD8,Leakage: derived from outcomes or follow-up
+EXPDD,"Leakage: another model's predicted risk, fitted on these outcomes"
+EXPD6,"Leakage: another model's predicted risk, fitted on these outcomes"
+EXPD14,"Leakage: another model's predicted risk, fitted on these outcomes"
+status_known,Outcome (built in Step 3)
+day0_event,Outcome (built in Step 3)
+time_days,Outcome (built in Step 3)
+event,Outcome (built in Step 3)
+event_label,Outcome (built in Step 3)
