@@ -1,0 +1,25 @@
+model,setting,chosen in Step 8,AUROC
+Logistic regression,{'C': 0.01},False,0.8164257371618875
+Logistic regression,{'C': 0.1},True,0.8190476863942111
+Logistic regression,{'C': 1},False,0.8185514591356545
+Logistic regression,{'C': 10},False,0.8182240229334471
+Decision tree,"{'max_depth': 2, 'min_samples_leaf': 50}",False,0.7703325583497461
+Decision tree,"{'max_depth': 2, 'min_samples_leaf': 100}",False,0.7703325583497461
+Decision tree,"{'max_depth': 2, 'min_samples_leaf': 200}",False,0.7708352420967969
+Decision tree,"{'max_depth': 3, 'min_samples_leaf': 50}",False,0.7851886309231364
+Decision tree,"{'max_depth': 3, 'min_samples_leaf': 100}",False,0.7851609602581612
+Decision tree,"{'max_depth': 3, 'min_samples_leaf': 200}",False,0.7891286261637821
+Decision tree,"{'max_depth': 4, 'min_samples_leaf': 50}",False,0.7885048063945062
+Decision tree,"{'max_depth': 4, 'min_samples_leaf': 100}",False,0.7873743060043499
+Decision tree,"{'max_depth': 4, 'min_samples_leaf': 200}",False,0.7905622740613342
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 50}",False,0.7780031741327245
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 100}",False,0.782911181469755
+Decision tree,"{'max_depth': 5, 'min_samples_leaf': 200}",True,0.7905933266964731
+Random forest,"{'max_features': 'sqrt', 'min_samples_leaf': 10}",False,0.809893308064892
+Random forest,"{'max_features': 'sqrt', 'min_samples_leaf': 25}",False,0.8134357680853929
+Random forest,"{'max_features': 'sqrt', 'min_samples_leaf': 50}",False,0.815331208636199
+Random forest,"{'max_features': 'sqrt', 'min_samples_leaf': 100}",False,0.8110012107453186
+Random forest,"{'max_features': 0.3, 'min_samples_leaf': 10}",False,0.8048135888790983
+Random forest,"{'max_features': 0.3, 'min_samples_leaf': 25}",True,0.8112765338618225
+Random forest,"{'max_features': 0.3, 'min_samples_leaf': 50}",False,0.8143698067542249
+Random forest,"{'max_features': 0.3, 'min_samples_leaf': 100}",False,0.8119607679162943
