@@ -1,0 +1,13 @@
+horizon,model,patients,deaths,predicted %,observed %,observed 95% CI,predicted inside CI
+3,Cox (competing-risk CIF),655,80,13.8,12.2,9.9-14.9,True
+3,Logistic regression,655,95,14.1,14.5,12.0-17.4,True
+3,Decision tree,655,83,13.7,12.7,10.3-15.4,True
+3,Random forest,655,88,12.2,13.4,11.0-16.3,True
+7,Cox (competing-risk CIF),655,136,24.1,20.8,17.8-24.0,False
+7,Logistic regression,655,143,24.2,21.8,18.8-25.2,True
+7,Decision tree,655,133,24.0,20.3,17.4-23.6,False
+7,Random forest,655,146,20.8,22.3,19.3-25.6,True
+14,Cox (competing-risk CIF),655,203,34.7,31.0,27.6-34.6,False
+14,Logistic regression,655,204,34.0,31.1,27.7-34.8,True
+14,Decision tree,655,196,30.9,29.9,26.5-33.5,True
+14,Random forest,655,210,32.0,32.1,28.6-35.7,True

@@ -41,10 +41,10 @@ Test set (1996), opened once, day 14: 2,670 patients, 213 deaths (8.0%). 95% CIs
 
 | Metric | Value (95% CI) | Baseline or reference |
 |---|---|---|
-| Discrimination, AUROC | 0.811 (0.785-0.836); validation 0.819 | Cox model 0.811 (0.786-0.837); random forest 0.804 (0.776-0.832) |
+| Discrimination, AUROC and C-index | AUROC 0.811 (0.785-0.836); validation 0.819 | Cox model AUROC 0.811 (0.786-0.837), Harrell's C-index 0.788 (0.760-0.814); random forest 0.804 (0.776-0.832) |
 | AUPRC versus prevalence | 0.287 (0.236-0.351) | prevalence 0.080 (random guessing) |
-| Brier score | 0.0650 (0.0584-0.0725) | average-risk baseline 0.074 (0.080 × 0.920), a Brier skill score of about 0.12; validation skill score 0.128 (0.103-0.150) (Step 10.1) |
-| Calibration | slope 1.00 (0.89-1.14); observed/expected 0.95 (0.85-1.07) | perfect calibration: slope 1, O/E 1 |
+| Brier score and Brier skill score | Brier 0.0650 (0.0584-0.0725); skill score 0.115 (0.073-0.154) | average-risk baseline (everyone given 8.0%); validation skill score 0.128 (0.103-0.150) (Step 10.1) |
+| Calibration | slope 1.00 (0.89-1.14); observed/expected 0.95 (0.85-1.07); highest-risk tenth 33.5% predicted vs 28.1% observed (23.0-33.8%) (Step 14.2) | perfect calibration: slope 1, O/E 1 |
 
 Notebook source: Steps 10, 11 and 14
 
